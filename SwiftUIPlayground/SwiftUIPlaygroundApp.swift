@@ -2,7 +2,7 @@
 //  SwiftUIPlaygroundApp.swift
 //  SwiftUIPlayground
 //
-//  Created by Sergio Martin Galán Medina on 23/11/26.
+//  Created by Paulina Mellado Mateos on 23/11/26.
 //
 
 import SwiftUI

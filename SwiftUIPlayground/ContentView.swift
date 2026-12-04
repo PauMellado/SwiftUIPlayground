@@ -2,7 +2,7 @@
 //  ContentView.swift
 //  SwiftUIPlayground
 //
-//  Created by Sergio Martin Galán Medina on 23/11/26.
+//  Created by Paulina Mellado Mateos on 23/11/26.
 //
 
 import SwiftUI
@@ -24,16 +24,7 @@ struct PerfilView: View {
                 
             }
             .buttonStyle(.borderedProminent)
-            Button {
-                isLiked.toggle()
-            } label: {
-                HStack {
-                    Image(systemName: isLiked ? "heart.fill" : "heart")
-                        .foregroundStyle(isLiked ? .red : .gray)
-                    Text(isLiked ? "Quitar Like" : "Dar Like")
-                        .foregroundStyle(.primary)
-                }
-            }
+            LikeButtonView(isLiked: $isLiked)
             Text(isLiked ? "1 like" : "0 likes")
         }
         .padding()
