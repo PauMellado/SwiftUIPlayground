@@ -25,6 +25,10 @@ struct LikeButtonView: View {
     }
 }
 
-#Preview {
+#Preview("Liked") {
     LikeButtonView(isLiked: .constant(true))
+}
+
+#Preview("Not liked") {
+    LikeButtonView(isLiked: .constant(false))
 }

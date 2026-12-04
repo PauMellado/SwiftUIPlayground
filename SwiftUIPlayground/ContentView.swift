@@ -20,7 +20,7 @@ struct PerfilView: View {
                 .fontWeight(.bold)
             Text("iOS Software Engineer")
                 .foregroundStyle(.secondary)
-            Button ("Editar Perfil") {
+            Button("Editar Perfil") {
                 
             }
             .buttonStyle(.borderedProminent)
